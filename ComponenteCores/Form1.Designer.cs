@@ -51,6 +51,7 @@
             this.toolStrip1.Size = new System.Drawing.Size(800, 155);
             this.toolStrip1.TabIndex = 0;
             this.toolStrip1.Text = "toolStrip1";
+            this.toolStrip1.ItemClicked += new System.Windows.Forms.ToolStripItemClickedEventHandler(this.toolStrip1_ItemClicked);
             // 
             // toolStripButton1
             // 
@@ -62,6 +63,7 @@
             this.toolStripButton1.Size = new System.Drawing.Size(132, 152);
             this.toolStripButton1.Text = "Radio Button";
             this.toolStripButton1.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            this.toolStripButton1.Click += new System.EventHandler(this.toolStripButton1_Click_2);
             // 
             // toolStripButton2
             // 
@@ -73,6 +75,7 @@
             this.toolStripButton2.Size = new System.Drawing.Size(132, 152);
             this.toolStripButton2.Text = "Check Box";
             this.toolStripButton2.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            this.toolStripButton2.Click += new System.EventHandler(this.toolStripButton2_Click);
             // 
             // toolStripButton3
             // 
@@ -84,6 +87,7 @@
             this.toolStripButton3.Size = new System.Drawing.Size(132, 152);
             this.toolStripButton3.Text = "List Box";
             this.toolStripButton3.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            this.toolStripButton3.Click += new System.EventHandler(this.toolStripButton3_Click);
             // 
             // toolStripButton4
             // 
@@ -96,6 +100,7 @@
             this.toolStripButton4.Size = new System.Drawing.Size(132, 152);
             this.toolStripButton4.Text = "Combo Text";
             this.toolStripButton4.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+            this.toolStripButton4.Click += new System.EventHandler(this.toolStripButton4_Click);
             // 
             // Form1
             // 
